@@ -18,7 +18,7 @@ cmake -P cmake/antlrCppGen.cmake
 ```
 3. 构建
 ```
-cmake -D"build" .
+cmake -B"build" .
 cd build
 make
 ```
